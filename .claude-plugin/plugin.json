@@ -1,0 +1,8 @@
+{
+  "name": "clihub",
+  "version": "0.1.0",
+  "description": "Discover, install, and manage CLI tools — the App Store for AI agents",
+  "author": "CliHub <hello@clihub.net>",
+  "homepage": "https://clihub.net",
+  "repository": "https://github.com/clihub-ai/clihub-claude-plugin"
+}
